@@ -1,8 +1,9 @@
+
 import 'package:flutter/Material.dart';
+import '../../constraints/AppRoutes.dart';
 
-import 'AppRoutes.dart';
+class LocationPage extends StatelessWidget {
 
-class HomePage extends StatelessWidget {
   List<Map<String, dynamic>> name = [
     {
       "image": "assets/images/Tourist1.jpg",
